@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99E47D35-DD8A-45AB-81DB-430800D2ADF2}|EStoreSimulator\\EStoreSimulator.csproj|e:\\_developming\\\u0441#\\projects\\estoresimulator\\estoresimulator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99E47D35-DD8A-45AB-81DB-430800D2ADF2}|EStoreSimulator\\EStoreSimulator.csproj|solutionrelative:estoresimulator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|e:\\_developming\\\u0441#\\projects\\estoresimulator\\estoresimulatorlibrary\\cartlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|solutionrelative:estoresimulatorlibrary\\cartlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|e:\\_developming\\\u0441#\\projects\\estoresimulator\\estoresimulatorlibrary\\productslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|solutionrelative:estoresimulatorlibrary\\productslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|e:\\_developming\\\u0441#\\projects\\estoresimulator\\estoresimulatorlibrary\\menulogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|solutionrelative:estoresimulatorlibrary\\menulogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|e:\\_developming\\\u0441#\\projects\\estoresimulator\\estoresimulatorlibrary\\cardvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|solutionrelative:estoresimulatorlibrary\\cardvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|e:\\_developming\\\u0441#\\projects\\estoresimulator\\estoresimulatorlibrary\\models\\regexs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|solutionrelative:estoresimulatorlibrary\\models\\regexs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|e:\\_developming\\\u0441#\\projects\\estoresimulator\\estoresimulatorlibrary\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|solutionrelative:estoresimulatorlibrary\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|e:\\_developming\\\u0441#\\projects\\estoresimulator\\estoresimulatorlibrary\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|solutionrelative:estoresimulatorlibrary\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|e:\\_developming\\\u0441#\\projects\\estoresimulator\\estoresimulatorlibrary\\models\\submenumodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|solutionrelative:estoresimulatorlibrary\\models\\submenumodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|e:\\_developming\\\u0441#\\projects\\estoresimulator\\estoresimulatorlibrary\\models\\productsdbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|solutionrelative:estoresimulatorlibrary\\models\\productsdbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|e:\\_developming\\\u0441#\\projects\\estoresimulator\\estoresimulatorlibrary\\models\\menumodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|solutionrelative:estoresimulatorlibrary\\models\\menumodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|e:\\_developming\\\u0441#\\projects\\estoresimulator\\estoresimulatorlibrary\\models\\shopingcartmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C3534D6-0229-46D9-9924-D0AAEEE73E2E}|EStoreSimulatorLibrary\\EStoreSimulatorLibrary.csproj|solutionrelative:estoresimulatorlibrary\\models\\shopingcartmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 473,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulator\\Program.cs",
+              "RelativeDocumentMoniker": "EStoreSimulator\\Program.cs",
+              "ToolTip": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulator\\Program.cs",
+              "RelativeToolTip": "EStoreSimulator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T20:05:05.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CardValidator.cs",
+              "DocumentMoniker": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\CardValidator.cs",
+              "RelativeDocumentMoniker": "EStoreSimulatorLibrary\\CardValidator.cs",
+              "ToolTip": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\CardValidator.cs",
+              "RelativeToolTip": "EStoreSimulatorLibrary\\CardValidator.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:35:23.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MenuLogic.cs",
+              "DocumentMoniker": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\MenuLogic.cs",
+              "RelativeDocumentMoniker": "EStoreSimulatorLibrary\\MenuLogic.cs",
+              "ToolTip": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\MenuLogic.cs",
+              "RelativeToolTip": "EStoreSimulatorLibrary\\MenuLogic.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:08:36.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsLogic.cs",
+              "DocumentMoniker": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\ProductsLogic.cs",
+              "RelativeDocumentMoniker": "EStoreSimulatorLibrary\\ProductsLogic.cs",
+              "ToolTip": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\ProductsLogic.cs",
+              "RelativeToolTip": "EStoreSimulatorLibrary\\ProductsLogic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T14:38:54.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartLogic.cs",
+              "DocumentMoniker": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\CartLogic.cs",
+              "RelativeDocumentMoniker": "EStoreSimulatorLibrary\\CartLogic.cs",
+              "ToolTip": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\CartLogic.cs",
+              "RelativeToolTip": "EStoreSimulatorLibrary\\CartLogic.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:15:01.673Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 21,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Regexs.cs",
+              "DocumentMoniker": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\Regexs.cs",
+              "RelativeDocumentMoniker": "EStoreSimulatorLibrary\\Models\\Regexs.cs",
+              "ToolTip": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\Regexs.cs",
+              "RelativeToolTip": "EStoreSimulatorLibrary\\Models\\Regexs.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAApwAsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:31:06.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductsDBModel.cs",
+              "DocumentMoniker": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\ProductsDBModel.cs",
+              "RelativeDocumentMoniker": "EStoreSimulatorLibrary\\Models\\ProductsDBModel.cs",
+              "ToolTip": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\ProductsDBModel.cs",
+              "RelativeToolTip": "EStoreSimulatorLibrary\\Models\\ProductsDBModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:27:21.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SubMenuModel.cs",
+              "DocumentMoniker": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\SubMenuModel.cs",
+              "RelativeDocumentMoniker": "EStoreSimulatorLibrary\\Models\\SubMenuModel.cs",
+              "ToolTip": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\SubMenuModel.cs",
+              "RelativeToolTip": "EStoreSimulatorLibrary\\Models\\SubMenuModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:21:03.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\ProductModel.cs",
+              "RelativeDocumentMoniker": "EStoreSimulatorLibrary\\Models\\ProductModel.cs",
+              "ToolTip": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\ProductModel.cs",
+              "RelativeToolTip": "EStoreSimulatorLibrary\\Models\\ProductModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:46:52.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "EStoreSimulatorLibrary\\Models\\Enums.cs",
+              "ToolTip": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\Enums.cs",
+              "RelativeToolTip": "EStoreSimulatorLibrary\\Models\\Enums.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:48:28.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MenuModel.cs",
+              "DocumentMoniker": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\MenuModel.cs",
+              "RelativeDocumentMoniker": "EStoreSimulatorLibrary\\Models\\MenuModel.cs",
+              "ToolTip": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\MenuModel.cs",
+              "RelativeToolTip": "EStoreSimulatorLibrary\\Models\\MenuModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:17:31.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ShopingCartModel.cs",
+              "DocumentMoniker": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\ShopingCartModel.cs",
+              "RelativeDocumentMoniker": "EStoreSimulatorLibrary\\Models\\ShopingCartModel.cs",
+              "ToolTip": "E:\\_DEVELOPMING\\\u0441#\\projects\\EStoreSimulator\\EStoreSimulatorLibrary\\Models\\ShopingCartModel.cs",
+              "RelativeToolTip": "EStoreSimulatorLibrary\\Models\\ShopingCartModel.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAArwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:55:23.987Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

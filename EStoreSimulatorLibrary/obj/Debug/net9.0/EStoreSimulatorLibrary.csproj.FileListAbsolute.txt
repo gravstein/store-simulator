@@ -1,0 +1,11 @@
+E:\_DEVELOPMING\с#\projects\EStoreSimulator\EStoreSimulatorLibrary\bin\Debug\net9.0\EStoreSimulatorLibrary.deps.json
+E:\_DEVELOPMING\с#\projects\EStoreSimulator\EStoreSimulatorLibrary\bin\Debug\net9.0\EStoreSimulatorLibrary.dll
+E:\_DEVELOPMING\с#\projects\EStoreSimulator\EStoreSimulatorLibrary\bin\Debug\net9.0\EStoreSimulatorLibrary.pdb
+E:\_DEVELOPMING\с#\projects\EStoreSimulator\EStoreSimulatorLibrary\obj\Debug\net9.0\EStoreSimulatorLibrary.GeneratedMSBuildEditorConfig.editorconfig
+E:\_DEVELOPMING\с#\projects\EStoreSimulator\EStoreSimulatorLibrary\obj\Debug\net9.0\EStoreSimulatorLibrary.AssemblyInfoInputs.cache
+E:\_DEVELOPMING\с#\projects\EStoreSimulator\EStoreSimulatorLibrary\obj\Debug\net9.0\EStoreSimulatorLibrary.AssemblyInfo.cs
+E:\_DEVELOPMING\с#\projects\EStoreSimulator\EStoreSimulatorLibrary\obj\Debug\net9.0\EStoreSimulatorLibrary.csproj.CoreCompileInputs.cache
+E:\_DEVELOPMING\с#\projects\EStoreSimulator\EStoreSimulatorLibrary\obj\Debug\net9.0\EStoreSimulatorLibrary.dll
+E:\_DEVELOPMING\с#\projects\EStoreSimulator\EStoreSimulatorLibrary\obj\Debug\net9.0\refint\EStoreSimulatorLibrary.dll
+E:\_DEVELOPMING\с#\projects\EStoreSimulator\EStoreSimulatorLibrary\obj\Debug\net9.0\EStoreSimulatorLibrary.pdb
+E:\_DEVELOPMING\с#\projects\EStoreSimulator\EStoreSimulatorLibrary\obj\Debug\net9.0\ref\EStoreSimulatorLibrary.dll

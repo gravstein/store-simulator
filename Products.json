@@ -1,0 +1,828 @@
+[
+  {
+    "Id": 1,
+    "Name": "Red Apples",
+    "Quantity": 150,
+    "Price": 120,
+    "UnitsOfMeasurement": "KG",
+    "Category": "FruitsAndVegetables"
+  },
+  {
+    "Id": 2,
+    "Name": "Bananas",
+    "Quantity": 200,
+    "Price": 80,
+    "UnitsOfMeasurement": "KG",
+    "Category": "FruitsAndVegetables"
+  },
+  {
+    "Id": 3,
+    "Name": "Potatoes",
+    "Quantity": 500,
+    "Price": 45,
+    "UnitsOfMeasurement": "KG",
+    "Category": "FruitsAndVegetables"
+  },
+  {
+    "Id": 4,
+    "Name": "Fresh Cucumbers",
+    "Quantity": 120,
+    "Price": 110,
+    "UnitsOfMeasurement": "KG",
+    "Category": "FruitsAndVegetables"
+  },
+
+  {
+    "Id": 5,
+    "Name": "Wheat Bread",
+    "Quantity": 60,
+    "Price": 35,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "BreadAndBakedGoods"
+  },
+  {
+    "Id": 6,
+    "Name": "Sweet Bun",
+    "Quantity": 100,
+    "Price": 25,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "BreadAndBakedGoods"
+  },
+  {
+    "Id": 7,
+    "Name": "Flatbread",
+    "Quantity": 80,
+    "Price": 30,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "BreadAndBakedGoods"
+  },
+
+  {
+    "Id": 8,
+    "Name": "Fresh Chicken",
+    "Quantity": 90,
+    "Price": 220,
+    "UnitsOfMeasurement": "KG",
+    "Category": "MeatAndPoultry"
+  },
+  {
+    "Id": 9,
+    "Name": "Beef Meat",
+    "Quantity": 40,
+    "Price": 350,
+    "UnitsOfMeasurement": "KG",
+    "Category": "MeatAndPoultry"
+  },
+  {
+    "Id": 10,
+    "Name": "Homemade Minced Meat",
+    "Quantity": 60,
+    "Price": 300,
+    "UnitsOfMeasurement": "KG",
+    "Category": "MeatAndPoultry"
+  },
+
+  {
+    "Id": 11,
+    "Name": "Milk 3.2%",
+    "Quantity": 120,
+    "Price": 70,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "DairyProducts"
+  },
+  {
+    "Id": 12,
+    "Name": "Cottage Cheese 5%",
+    "Quantity": 50,
+    "Price": 140,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "DairyProducts"
+  },
+  {
+    "Id": 13,
+    "Name": "Dutch Cheese",
+    "Quantity": 30,
+    "Price": 520,
+    "UnitsOfMeasurement": "KG",
+    "Category": "DairyProducts"
+  },
+
+  {
+    "Id": 14,
+    "Name": "Long-Grain Rice",
+    "Quantity": 200,
+    "Price": 95,
+    "UnitsOfMeasurement": "KG",
+    "Category": "Grocery"
+  },
+  {
+    "Id": 15,
+    "Name": "Buckwheat",
+    "Quantity": 140,
+    "Price": 120,
+    "UnitsOfMeasurement": "KG",
+    "Category": "Grocery"
+  },
+  {
+    "Id": 16,
+    "Name": "Pasta",
+    "Quantity": 100,
+    "Price": 60,
+    "UnitsOfMeasurement": "KG",
+    "Category": "Grocery"
+  },
+
+  {
+    "Id": 17,
+    "Name": "Milk Chocolate",
+    "Quantity": 70,
+    "Price": 150,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+  {
+    "Id": 18,
+    "Name": "Potato Chips",
+    "Quantity": 90,
+    "Price": 95,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+  {
+    "Id": 19,
+    "Name": "Sugar Cookies",
+    "Quantity": 120,
+    "Price": 80,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+
+  {
+    "Id": 20,
+    "Name": "Mineral Water",
+    "Quantity": 150,
+    "Price": 40,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Beverages"
+  },
+  {
+    "Id": 21,
+    "Name": "Apple Juice",
+    "Quantity": 110,
+    "Price": 95,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Beverages"
+  },
+  {
+    "Id": 22,
+    "Name": "Black Tea",
+    "Quantity": 80,
+    "Price": 180,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Beverages"
+  },
+
+  {
+    "Id": 23,
+    "Name": "Paper Napkins",
+    "Quantity": 200,
+    "Price": 30,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "HouseholdGoodsAndSmallItems"
+  },
+  {
+    "Id": 24,
+    "Name": "Dishwashing Liquid",
+    "Quantity": 70,
+    "Price": 90,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "HouseholdGoodsAndSmallItems"
+  },
+  {
+    "Id": 25,
+    "Name": "Garbage Bags",
+    "Quantity": 100,
+    "Price": 55,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "HouseholdGoodsAndSmallItems"
+  },
+
+  {
+    "Id": 26,
+    "Name": "Tomatoes",
+    "Quantity": 130,
+    "Price": 140,
+    "UnitsOfMeasurement": "KG",
+    "Category": "FruitsAndVegetables"
+  },
+  {
+    "Id": 27,
+    "Name": "Lettuce",
+    "Quantity": 60,
+    "Price": 55,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "FruitsAndVegetables"
+  },
+  {
+    "Id": 28,
+    "Name": "Mandarins",
+    "Quantity": 90,
+    "Price": 160,
+    "UnitsOfMeasurement": "KG",
+    "Category": "FruitsAndVegetables"
+  },
+
+  {
+    "Id": 29,
+    "Name": "Rye Bread",
+    "Quantity": 40,
+    "Price": 38,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "BreadAndBakedGoods"
+  },
+  {
+    "Id": 30,
+    "Name": "Croissant",
+    "Quantity": 70,
+    "Price": 45,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "BreadAndBakedGoods"
+  },
+  {
+    "Id": 31,
+    "Name": "Chocolate Muffin",
+    "Quantity": 50,
+    "Price": 55,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "BreadAndBakedGoods"
+  },
+
+  {
+    "Id": 32,
+    "Name": "Pork Chops",
+    "Quantity": 55,
+    "Price": 330,
+    "UnitsOfMeasurement": "KG",
+    "Category": "MeatAndPoultry"
+  },
+  {
+    "Id": 33,
+    "Name": "Turkey Fillet",
+    "Quantity": 45,
+    "Price": 310,
+    "UnitsOfMeasurement": "KG",
+    "Category": "MeatAndPoultry"
+  },
+  {
+    "Id": 34,
+    "Name": "Chicken Wings",
+    "Quantity": 90,
+    "Price": 170,
+    "UnitsOfMeasurement": "KG",
+    "Category": "MeatAndPoultry"
+  },
+
+  {
+    "Id": 35,
+    "Name": "Butter 82%",
+    "Quantity": 40,
+    "Price": 250,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "DairyProducts"
+  },
+  {
+    "Id": 36,
+    "Name": "Yogurt Natural",
+    "Quantity": 80,
+    "Price": 85,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "DairyProducts"
+  },
+  {
+    "Id": 37,
+    "Name": "Sour Cream 20%",
+    "Quantity": 70,
+    "Price": 120,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "DairyProducts"
+  },
+
+  {
+    "Id": 38,
+    "Name": "Sugar",
+    "Quantity": 300,
+    "Price": 70,
+    "UnitsOfMeasurement": "KG",
+    "Category": "Grocery"
+  },
+  {
+    "Id": 39,
+    "Name": "Salt",
+    "Quantity": 250,
+    "Price": 35,
+    "UnitsOfMeasurement": "KG",
+    "Category": "Grocery"
+  },
+  {
+    "Id": 40,
+    "Name": "Flour",
+    "Quantity": 180,
+    "Price": 65,
+    "UnitsOfMeasurement": "KG",
+    "Category": "Grocery"
+  },
+
+  {
+    "Id": 41,
+    "Name": "Wafers Vanilla",
+    "Quantity": 100,
+    "Price": 75,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+  {
+    "Id": 42,
+    "Name": "Caramel Candies",
+    "Quantity": 180,
+    "Price": 55,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+  {
+    "Id": 43,
+    "Name": "Peanut Snacks",
+    "Quantity": 140,
+    "Price": 90,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+
+  {
+    "Id": 44,
+    "Name": "Cola Drink",
+    "Quantity": 100,
+    "Price": 65,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Beverages"
+  },
+  {
+    "Id": 45,
+    "Name": "Energy Drink",
+    "Quantity": 80,
+    "Price": 150,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Beverages"
+  },
+  {
+    "Id": 46,
+    "Name": "Green Tea",
+    "Quantity": 60,
+    "Price": 190,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Beverages"
+  },
+
+  {
+    "Id": 47,
+    "Name": "Laundry Detergent",
+    "Quantity": 70,
+    "Price": 220,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "HouseholdGoodsAndSmallItems"
+  },
+  {
+    "Id": 48,
+    "Name": "Toilet Paper",
+    "Quantity": 200,
+    "Price": 40,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "HouseholdGoodsAndSmallItems"
+  },
+  {
+    "Id": 49,
+    "Name": "Sponges for Cleaning",
+    "Quantity": 150,
+    "Price": 25,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "HouseholdGoodsAndSmallItems"
+  },
+  {
+    "Id": 50,
+    "Name": "Air Freshener",
+    "Quantity": 60,
+    "Price": 120,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "HouseholdGoodsAndSmallItems"
+  },
+
+  {
+    "Id": 51,
+    "Name": "Green Apples",
+    "Quantity": 140,
+    "Price": 130,
+    "UnitsOfMeasurement": "KG",
+    "Category": "FruitsAndVegetables"
+  },
+  {
+    "Id": 52,
+    "Name": "Pears",
+    "Quantity": 110,
+    "Price": 150,
+    "UnitsOfMeasurement": "KG",
+    "Category": "FruitsAndVegetables"
+  },
+  {
+    "Id": 53,
+    "Name": "Red Grapes",
+    "Quantity": 90,
+    "Price": 280,
+    "UnitsOfMeasurement": "KG",
+    "Category": "FruitsAndVegetables"
+  },
+  {
+    "Id": 54,
+    "Name": "White Cabbage",
+    "Quantity": 200,
+    "Price": 60,
+    "UnitsOfMeasurement": "KG",
+    "Category": "FruitsAndVegetables"
+  },
+  {
+    "Id": 55,
+    "Name": "Onions",
+    "Quantity": 300,
+    "Price": 45,
+    "UnitsOfMeasurement": "KG",
+    "Category": "FruitsAndVegetables"
+  },
+
+  {
+    "Id": 56,
+    "Name": "Baguette",
+    "Quantity": 70,
+    "Price": 40,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "BreadAndBakedGoods"
+  },
+  {
+    "Id": 57,
+    "Name": "Garlic Bread",
+    "Quantity": 50,
+    "Price": 55,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "BreadAndBakedGoods"
+  },
+  {
+    "Id": 58,
+    "Name": "Butter Croissant",
+    "Quantity": 80,
+    "Price": 50,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "BreadAndBakedGoods"
+  },
+  {
+    "Id": 59,
+    "Name": "Raisin Bun",
+    "Quantity": 60,
+    "Price": 45,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "BreadAndBakedGoods"
+  },
+  {
+    "Id": 60,
+    "Name": "Sesame Bread Roll",
+    "Quantity": 90,
+    "Price": 35,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "BreadAndBakedGoods"
+  },
+
+  {
+    "Id": 61,
+    "Name": "Pork Ribs",
+    "Quantity": 50,
+    "Price": 340,
+    "UnitsOfMeasurement": "KG",
+    "Category": "MeatAndPoultry"
+  },
+  {
+    "Id": 62,
+    "Name": "Chicken Breast",
+    "Quantity": 100,
+    "Price": 250,
+    "UnitsOfMeasurement": "KG",
+    "Category": "MeatAndPoultry"
+  },
+  {
+    "Id": 63,
+    "Name": "Lamb Meat",
+    "Quantity": 40,
+    "Price": 480,
+    "UnitsOfMeasurement": "KG",
+    "Category": "MeatAndPoultry"
+  },
+  {
+    "Id": 64,
+    "Name": "Chicken Drumsticks",
+    "Quantity": 80,
+    "Price": 160,
+    "UnitsOfMeasurement": "KG",
+    "Category": "MeatAndPoultry"
+  },
+  {
+    "Id": 65,
+    "Name": "Beef Liver",
+    "Quantity": 55,
+    "Price": 260,
+    "UnitsOfMeasurement": "KG",
+    "Category": "MeatAndPoultry"
+  },
+
+  {
+    "Id": 66,
+    "Name": "Cream Cheese",
+    "Quantity": 60,
+    "Price": 200,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "DairyProducts"
+  },
+  {
+    "Id": 67,
+    "Name": "Chocolate Milk",
+    "Quantity": 90,
+    "Price": 90,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "DairyProducts"
+  },
+  {
+    "Id": 68,
+    "Name": "Greek Yogurt",
+    "Quantity": 70,
+    "Price": 110,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "DairyProducts"
+  },
+  {
+    "Id": 69,
+    "Name": "Mozzarella Cheese",
+    "Quantity": 40,
+    "Price": 450,
+    "UnitsOfMeasurement": "KG",
+    "Category": "DairyProducts"
+  },
+  {
+    "Id": 70,
+    "Name": "Whipping Cream",
+    "Quantity": 50,
+    "Price": 160,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "DairyProducts"
+  },
+
+  {
+    "Id": 71,
+    "Name": "Oats",
+    "Quantity": 150,
+    "Price": 85,
+    "UnitsOfMeasurement": "KG",
+    "Category": "Grocery"
+  },
+  {
+    "Id": 72,
+    "Name": "Barley",
+    "Quantity": 130,
+    "Price": 75,
+    "UnitsOfMeasurement": "KG",
+    "Category": "Grocery"
+  },
+  {
+    "Id": 73,
+    "Name": "Corn Flour",
+    "Quantity": 100,
+    "Price": 70,
+    "UnitsOfMeasurement": "KG",
+    "Category": "Grocery"
+  },
+  {
+    "Id": 74,
+    "Name": "Lentils",
+    "Quantity": 140,
+    "Price": 130,
+    "UnitsOfMeasurement": "KG",
+    "Category": "Grocery"
+  },
+  {
+    "Id": 75,
+    "Name": "Canned Beans",
+    "Quantity": 120,
+    "Price": 95,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Grocery"
+  },
+
+  {
+    "Id": 76,
+    "Name": "Dark Chocolate",
+    "Quantity": 80,
+    "Price": 170,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+  {
+    "Id": 77,
+    "Name": "Popcorn",
+    "Quantity": 140,
+    "Price": 65,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+  {
+    "Id": 78,
+    "Name": "Pretzels",
+    "Quantity": 120,
+    "Price": 85,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+  {
+    "Id": 79,
+    "Name": "Chocolate Cookies",
+    "Quantity": 100,
+    "Price": 95,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+  {
+    "Id": 80,
+    "Name": "Nut Mix",
+    "Quantity": 70,
+    "Price": 200,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+
+  {
+    "Id": 81,
+    "Name": "Orange Juice",
+    "Quantity": 110,
+    "Price": 100,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Beverages"
+  },
+  {
+    "Id": 82,
+    "Name": "Sparkling Water",
+    "Quantity": 150,
+    "Price": 45,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Beverages"
+  },
+  {
+    "Id": 83,
+    "Name": "Herbal Tea",
+    "Quantity": 90,
+    "Price": 170,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Beverages"
+  },
+  {
+    "Id": 84,
+    "Name": "Iced Coffee",
+    "Quantity": 75,
+    "Price": 140,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Beverages"
+  },
+  {
+    "Id": 85,
+    "Name": "Grape Juice",
+    "Quantity": 80,
+    "Price": 120,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Beverages"
+  },
+
+  {
+    "Id": 86,
+    "Name": "Kitchen Towels",
+    "Quantity": 140,
+    "Price": 60,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "HouseholdGoodsAndSmallItems"
+  },
+  {
+    "Id": 87,
+    "Name": "Laundry Softener",
+    "Quantity": 70,
+    "Price": 180,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "HouseholdGoodsAndSmallItems"
+  },
+  {
+    "Id": 88,
+    "Name": "Dish Sponges",
+    "Quantity": 200,
+    "Price": 20,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "HouseholdGoodsAndSmallItems"
+  },
+  {
+    "Id": 89,
+    "Name": "Rubber Gloves",
+    "Quantity": 90,
+    "Price": 55,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "HouseholdGoodsAndSmallItems"
+  },
+  {
+    "Id": 90,
+    "Name": "Trash Can Liners",
+    "Quantity": 110,
+    "Price": 50,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "HouseholdGoodsAndSmallItems"
+  },
+
+  {
+    "Id": 91,
+    "Name": "Baking Powder",
+    "Quantity": 80,
+    "Price": 40,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Grocery"
+  },
+  {
+    "Id": 92,
+    "Name": "Olive Oil",
+    "Quantity": 60,
+    "Price": 320,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Grocery"
+  },
+  {
+    "Id": 93,
+    "Name": "Sunflower Oil",
+    "Quantity": 100,
+    "Price": 150,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Grocery"
+  },
+  {
+    "Id": 94,
+    "Name": "Tomato Paste",
+    "Quantity": 90,
+    "Price": 85,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Grocery"
+  },
+  {
+    "Id": 95,
+    "Name": "Canned Tuna",
+    "Quantity": 70,
+    "Price": 140,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "Grocery"
+  },
+
+  {
+    "Id": 96,
+    "Name": "Energy Bar",
+    "Quantity": 120,
+    "Price": 75,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+  {
+    "Id": 97,
+    "Name": "Salted Peanuts",
+    "Quantity": 110,
+    "Price": 60,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+  {
+    "Id": 98,
+    "Name": "Fruit Gummies",
+    "Quantity": 130,
+    "Price": 85,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+  {
+    "Id": 99,
+    "Name": "Chocolate Bars Mix",
+    "Quantity": 70,
+    "Price": 180,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  },
+  {
+    "Id": 100,
+    "Name": "Caramel Popcorn",
+    "Quantity": 90,
+    "Price": 95,
+    "UnitsOfMeasurement": "Piece",
+    "Category": "SweetsAndSnacks"
+  }
+
+]
